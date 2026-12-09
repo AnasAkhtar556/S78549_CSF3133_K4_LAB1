@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership</title>
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="Lab7_ExerB.css">
+</head>
+<body>
+
+<!-- Side Navigation -->
+<nav class="sidenav">
+    <h2 class="logo">KampusFit</h2>
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+</nav>
+
+<!-- Main Content Area (shifted right to avoid overlap with side nav) -->
+<div class="main-content">
+
+    <!-- 1. Full-Width Banner with Semi-Transparent Text Overlay -->
+    <header class="banner">
+        <img src="gym_banner.jpg" alt="Students working out at KampusFit">
+        <div class="banner-overlay">
+            <h1>KampusFit Student Club</h1>
+            <p>Train Stronger. Move Better. Build Campus Energy.</p>
+        </div>
+    </header>
+
+    <!-- 2. About Section -->
+    <section id="about" class="section">
+        <h2>About KampusFit</h2>
+        <p>
+            KampusFit is UMT's student fitness and wellness community. Whether you are a beginner
+            looking to build healthy daily habits or an athlete training for varsity competitions, we host
+            weekly strength sessions, cardio bootcamps, and outdoor mobility workshops open to all skill levels. Join us now!
+        </p>
+    </section>
+
+    <!-- 3. Coach Profile Card Section -->
+    <section id="coach" class="section bg-light">
+        <h2>Meet Your Coach</h2>
+        <div class="profile-card">
+            <img src="coach.jpg" alt="Coach Maouricio" class="profile-img">
+            <h3>Coach Mauricio</h3>
+            <p class="title">Head Strength &amp; Conditioning Coach</p>
+            <p class="bio">
+                Certified personal trainer with 6 years of experience coaching university athletes
+                in functional fitness, endurance, and injury prevention.
+            </p>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+            <a href="#join" class="contact-btn">Contact</a>
+        </div>
+    </section>
+
+    <!-- 4. Join Section: Progress Bar & Sign-Up Form on Background Image -->
+    <section id="join" class="join-section">
+        <div class="form-wrapper">
+            <h2>Join KampusFit Today</h2>
+
+            <!-- Dynamic Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">0%</div>
+            </div>
+            <p id="progressMessage" class="progress-msg"></p>
+
+            <!-- Membership Sign-Up Form -->
+            <form id="membershipForm">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" class="track-field" placeholder="Enter your full name" required>
+
+                <label for="email">E-mail Address</label>
+                <input type="email" id="email" name="email" class="track-field" placeholder="student@ocean.umt.edu.my" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+                <label for="activity">Preferred Activity</label>
+                <select id="activity" name="activity" class="track-field" required>
+                    <option value="">-- Select an activity --</option>
+                    <option value="strength">Strength &amp; Conditioning</option>
+                    <option value="hiit">HIIT Cardio Bootcamp</option>
+                    <option value="running">Campus Running Club</option>
+                    <option value="yoga">Mobility &amp; Yoga</option>
+                </select>
+
+                <button type="submit" class="submit-btn">Submit Membership</button>
+            </form>
+        </div>
+    </section>
+
+</div>
+
+<!-- Link to external JavaScript file -->
+<script src="Lab7_ExerB.js"></script>
+</body>
+</html>
