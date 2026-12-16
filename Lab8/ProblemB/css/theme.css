@@ -1,0 +1,141 @@
+/* 1. Brand Theme Variables & Typography */
+:root {
+  --tz-primary: #5B21B6;
+  --tz-primary-dark: #1E1B4B;
+  --tz-accent: #FBBF24;
+  --tz-accent-hover: #F59E0B;
+
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: "Inter", system-ui, -apple-system, sans-serif;
+  --bs-body-color: #1F2937;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3, .navbar-brand, .section-title {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 2. Navigation Bar & Active Link State */
+.site-navbar {
+  background-color: var(--tz-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.site-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  padding-bottom: 0.35rem;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus {
+  color: #ffffff;
+}
+
+.site-navbar .nav-link.active {
+  color: var(--tz-accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--tz-accent);
+}
+
+/* 3. Branded Accent Button */
+.btn-brand-accent {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #111827;
+}
+
+.btn-brand-accent:hover,
+.btn-brand-accent:focus,
+.btn-brand-accent:active {
+  background-color: var(--tz-accent-hover);
+  border-color: var(--tz-accent-hover);
+  color: #111827;
+}
+
+/* 4. Hero Header with Cover Background */
+.hero-header {
+  background-image:
+          linear-gradient(120deg, rgba(30, 27, 75, 0.88) 0%, rgba(91, 33, 182, 0.72) 100%),
+          url("../assets/Tech products.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 5. Section Titles & Product Cards */
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-weight: 700;
+  color: #1E1B4B;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 3px;
+  margin-top: 6px;
+  background-color: var(--tz-accent);
+  border-radius: 2px;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-img {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.contact-section {
+  background-color: #F8FAFC;
+}
+
+/* 6. Toast & Footer Styling */
+#cartToast {
+  background-color: var(--tz-primary-dark);
+  border-left: 4px solid var(--tz-accent);
+  color: #ffffff;
+}
+
+.site-footer {
+  background-color: var(--tz-primary-dark);
+  color: #ffffff;
+  padding: 20px 0;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+  color: var(--tz-accent);
+  text-decoration: underline;
+}

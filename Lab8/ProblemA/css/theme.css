@@ -1,0 +1,183 @@
+
+body {
+    background-color: #FFF8F0;
+}
+
+.sunset-bg-soft {
+    background: linear-gradient(180deg, #FFF5EA 0%, #FFE8D2 100%);
+}
+
+.sand-section {
+    background: linear-gradient(180deg, #FFE2C6 0%, #FCD5B4 50%, #F9C6A3 100%);
+}
+
+.sunset-bg-glow {
+    background: linear-gradient(180deg, #FFE8D2 0%, #FFF7EE 60%, #FDE4CF 100%);
+}
+
+:root {
+    --brand: #1D4E89;
+    --brand-dark: #132A4A;
+    --brand-sand: #FFF3E0;
+    --brand-accent: #F48C06;
+    --brand-coral: #E85D04;
+    --brand-accent-hover: #DC7600;
+
+    --bs-primary: #1D4E89;
+    --bs-primary-rgb: 29, 78, 137;
+    --bs-body-font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --bs-body-color: #1F2937;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, .section-heading, .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+.section-heading {
+    position: relative;
+    display: inline-block;
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    margin: 8px auto 0;
+    background: linear-gradient(90deg, var(--brand-accent), var(--brand-coral));
+    border-radius: 2px;
+}
+
+#about .section-heading::after {
+    margin-left: 0;
+}
+
+/* Navigation bar */
+.site-navbar {
+    background: linear-gradient(90deg, #132A4A 0%, #1D4E89 100%);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.86);
+    padding-bottom: 0.35rem;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link:focus,
+.site-navbar .nav-link.active {
+    color: #ffffff;
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Custom branded sunset button */
+.btn-accent {
+    background: linear-gradient(135deg, var(--brand-accent), var(--brand-coral));
+    border: none;
+    color: #ffffff;
+}
+
+.btn-accent:hover,
+.btn-accent:focus,
+.btn-accent:active {
+    background: linear-gradient(135deg, var(--brand-accent-hover), #C84B00);
+    color: #ffffff;
+}
+
+/* Hero carousel slides */
+.hero-slide {
+    min-height: 460px;
+    padding: 4.5rem 1rem;
+    background-size: cover;
+    background-position: center;
+    text-shadow: 0 2px 14px rgba(10, 20, 38, 0.65);
+}
+
+.hero-slide-1 {
+    background-image: linear-gradient(135deg, rgba(19, 42, 74, 0.85), rgba(232, 93, 4, 0.68));
+}
+
+.hero-slide-2 {
+    background-image: linear-gradient(135deg, rgba(29, 78, 137, 0.82), rgba(244, 140, 6, 0.68));
+}
+
+.hero-slide-3 {
+    background-image: linear-gradient(135deg, rgba(19, 42, 74, 0.88), rgba(42, 111, 151, 0.75));
+}
+
+/* Sections & room cards */
+.sand-section {
+    background-color: var(--brand-sand);
+}
+
+.room-card {
+    border-radius: 0.75rem;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-4px);
+}
+
+.featured-room {
+    border: 1.5px solid var(--brand-accent);
+}
+
+.room-thumb {
+    height: 185px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-thumb-garden {
+    background-image: linear-gradient(135deg, #F6BD60, #2A6F97);
+}
+
+.room-thumb-sea {
+    background-image: linear-gradient(135deg, #F48C06, #E85D04 52%, #1D4E89);
+}
+
+.room-thumb-chalet {
+    background-image: linear-gradient(135deg, #90E0EF, #1D4E89 58%, #132A4A);
+}
+
+/* Footer */
+.site-footer {
+    background: linear-gradient(180deg, #132A4A 0%, #0C1B33 100%);
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus {
+    color: var(--brand-accent);
+    text-decoration: underline;
+}
+
+/* Branded toast styling */
+#resortToast {
+    background-color: var(--brand-dark) !important;
+    border-left: 4px solid var(--brand-accent) !important;
+    color: #ffffff;
+}
